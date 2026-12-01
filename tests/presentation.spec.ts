@@ -6,6 +6,7 @@ const benchmarks = [
   [2, 'problem', 'The problem'],
   [3, 'departure-impact', 'Why departure routes matter'],
   [4, 'glossary', 'The terms we need'],
+  ['4A', 'data-sources', 'The data behind MASAR'],
   [5, 'idea', 'The idea'],
   [6, 'what-if', 'A what-if calculator for departure routes'],
   [7, 'workflow', 'How the calculator works'],
@@ -43,6 +44,13 @@ test.describe('1920 × 1080 presentation screenshots', () => {
         }).map((element) => element.textContent)
       })
       expect(clippedBlocks).toEqual([])
+      if (number === '4A') {
+        const table = page.getByRole('table', { name: 'MASAR data layers A1 to A6' })
+        await expect(table.locator('.data-layer-code')).toHaveText(['A1', 'A2', 'A3', 'A4', 'A5', 'A6'])
+        await expect(table.getByRole('link')).toHaveCount(6)
+        await expect(page.locator('.data-scenario-note')).toContainText('48 what-if scenarios')
+        await expect(page.locator('.data-scenario-note')).toContainText('A2 tracks and A4 weather')
+      }
       if (number === 7) {
         await expect(page.locator('.workflow-callouts .stage-source')).toHaveText([
           'Map 2', 'eAIP data', 'OpenAP', 'ECAC Doc 29', 'WorldPop',
@@ -79,7 +87,7 @@ test.describe('1920 × 1080 presentation screenshots', () => {
 })
 
 test('keyboard, navigation buttons, browser history, fullscreen and viewport fit', async ({ page }) => {
-  const currentSlide = (number: number) => page.locator('[data-slide="' + number + '"]')
+  const currentSlide = (number: number | string) => page.locator('[data-slide="' + number + '"]')
   await page.goto('/')
   await expect(currentSlide(1)).toBeVisible()
   await expect(page.getByRole('button', { name: 'Previous slide' })).toBeDisabled()
@@ -94,6 +102,13 @@ test('keyboard, navigation buttons, browser history, fullscreen and viewport fit
   await expect(currentSlide(2)).toBeVisible()
   await page.keyboard.press('Home')
   await expect(currentSlide(1)).toBeVisible()
+  await page.goto('/#slide-4')
+  await expect(currentSlide(4)).toBeVisible()
+  await page.keyboard.press('ArrowRight')
+  await expect(currentSlide('4A')).toBeVisible()
+  await expect(page).toHaveURL(/#slide-4A$/)
+  await page.keyboard.press('ArrowRight')
+  await expect(currentSlide(5)).toBeVisible()
   await page.goto('/#slide-10')
   await expect(currentSlide(10)).toBeVisible()
   await page.keyboard.press('ArrowRight')

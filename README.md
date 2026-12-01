@@ -1,6 +1,6 @@
 # MASAR browser presentation
 
-The browser deck contains 12 slides and preserves their original slide numbers. It uses React, TypeScript, Tailwind CSS, Motion, and data-driven SVG diagrams on a 1920 × 1080 canvas.
+The browser deck contains 13 slides and preserves the original slide links. Slide 4A explains the A1–A6 data sources. It uses React, TypeScript, Tailwind CSS, Motion, and data-driven SVG diagrams on a 1920 × 1080 canvas.
 
 [Open the live presentation](https://masar-presentation-gules.vercel.app/)
 
@@ -23,7 +23,7 @@ npx playwright install chromium --only-shell
 npm run review
 ```
 
-The review command captures the 12 active slides at 1920 × 1080 in [screenshots](screenshots/). It also checks content bounds, route schematics, selected scenario figures, navigation, fullscreen and viewport fit. It starts the local server if needed. The production build is written to `dist/`.
+The review command captures the 13 active slides at 1920 × 1080 in [screenshots](screenshots/). It also checks content bounds, route schematics, selected scenario figures, navigation, fullscreen and viewport fit. It starts the local server if needed. The production build is written to `dist/`.
 
 ### Inspect an animation frame
 
