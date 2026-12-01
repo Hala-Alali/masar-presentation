@@ -89,33 +89,96 @@ export function Glossary() {
 export function SFACContext() {
   return (
     <div className="brochure spread">
-      <SlideHeading>MASAR and Saudi Future Airspace Concept (SFAC)</SlideHeading>
+      <SlideHeading>MASAR × SFAC</SlideHeading>
 
       <div className="problem-content">
         <Reveal delay={0.12}>
           <p className="body-copy">
-            The Saudi Future Airspace Concept (SFAC) aims to modernize Saudi airspace
-            to support future air traffic demands while improving efficiency, capacity,
-            flexibility, safety, and environmental performance.
+            The Saudi Future Airspace Concept (SFAC) aims to modernize Saudi
+            airspace to accommodate future air traffic demands while enhancing
+            efficiency, capacity, flexibility, safety, and environmental performance.
           </p>
         </Reveal>
 
-        <Reveal delay={0.22}>
-          <h2>Relevant SFAC Directions</h2>
-          <ul>
-            <li><strong>Airspace Efficiency:</strong> Improving the efficiency of airspace organization and operations.</li>
-            <li><strong>Environmental Performance:</strong> Supporting more environmentally efficient aviation operations.</li>
-            <li><strong>Airspace Optimization:</strong> Optimizing airspace structures to accommodate future air traffic demands.</li>
-          </ul>
+        <Reveal delay={0.2}>
+          <h2>Key SFAC Directions</h2>
+
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
+              gap: '18px',
+              marginTop: '20px',
+            }}
+          >
+            <div
+              style={{
+                padding: '24px',
+                borderRadius: '16px',
+                background: '#eef3f8',
+                borderTop: '4px solid #24476a',
+              }}
+            >
+              <h3>Airspace Efficiency</h3>
+              <p className="body-copy">
+                Improving the efficiency of airspace organization and operations.
+              </p>
+            </div>
+
+            <div
+              style={{
+                padding: '24px',
+                borderRadius: '16px',
+                background: '#eef3f8',
+                borderTop: '4px solid #527b72',
+              }}
+            >
+              <h3>Environmental Performance</h3>
+              <p className="body-copy">
+                Supporting more environmentally efficient aviation operations.
+              </p>
+            </div>
+
+            <div
+              style={{
+                padding: '24px',
+                borderRadius: '16px',
+                background: '#eef3f8',
+                borderTop: '4px solid #8295a9',
+              }}
+            >
+              <h3>Airspace Optimization</h3>
+              <p className="body-copy">
+                Optimizing airspace structures to accommodate future traffic demands.
+              </p>
+            </div>
+          </div>
         </Reveal>
 
         <Reveal delay={0.32}>
-          <h2>How MASAR Relates</h2>
-          <p className="body-copy">
-            MASAR compares SID departure alternatives at Jeddah Airport in terms of
-            fuel consumption, CO₂ emissions, and noise metrics. This analysis relates
-            to SFAC's broader directions toward airspace efficiency and environmental performance.
-          </p>
+          <div
+            style={{
+              marginTop: '28px',
+              padding: '28px',
+              borderRadius: '18px',
+              background: '#142d49',
+              color: '#ffffff',
+            }}
+          >
+            <h2 style={{ color: '#ffffff' }}>How MASAR Relates</h2>
+
+            <p
+              style={{
+                color: '#e1eaf2',
+                lineHeight: 1.7,
+              }}
+            >
+              MASAR compares SID departure alternatives at Jeddah Airport in terms
+              of fuel consumption, CO₂ emissions, and noise metrics. This analysis
+              relates to SFAC's broader directions toward airspace efficiency and
+              environmental performance.
+            </p>
+          </div>
         </Reveal>
       </div>
     </div>
