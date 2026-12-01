@@ -1,4 +1,4 @@
-import { CalculatorIdea, DepartureProblem, Glossary, IdeaChapter, ProblemChapter, BuiltChapter } from './slides/Context'
+import { CalculatorIdea, DepartureProblem, Glossary, IdeaChapter, ProblemChapter, BuiltChapter, SFACContext } from './slides/Context'
 import { Cover } from './slides/Cover'
 import { DataSources } from './slides/DataSources'
 import { Findings } from './slides/Findings'
@@ -10,6 +10,7 @@ export const slides = [
   { number: 1, name: 'MASAR', Component: Cover },
   { number: 2, name: 'The problem', Component: ProblemChapter },
   { number: 3, name: 'Why departure routes matter', Component: DepartureProblem },
+  { number: '3A', name: 'MASAR and SFAC', Component: SFACContext },
   { number: 4, name: 'The terms we need', Component: Glossary },
   { number: '4A', name: 'The data behind MASAR', Component: DataSources },
   { number: 5, name: 'The idea', Component: IdeaChapter },
