@@ -4,6 +4,7 @@ import { caseCount, references } from '../deckData'
 const layers = [
   {
     id: 'A1',
+    logos: [{ file: 'sans.svg', alt: '' }],
     name: 'Published procedures',
     source: 'SANS eAIP',
     detail: 'Departure procedures for 34C and 34L',
@@ -12,6 +13,7 @@ const layers = [
   },
   {
     id: 'A2',
+    logos: [{ file: 'wingbits.svg', alt: '' }],
     name: 'Observed flights',
     source: 'Wingbits ADS-B',
     detail: 'Position reports from 1 October 2026',
@@ -20,6 +22,7 @@ const layers = [
   },
   {
     id: 'A3',
+    logos: [{ file: 'openap.png', alt: '' }],
     name: 'Aircraft performance',
     source: 'OpenAP',
     detail: 'Aircraft, engine and fuel-flow models',
@@ -28,6 +31,7 @@ const layers = [
   },
   {
     id: 'A4',
+    logos: [{ file: 'copernicus.png', alt: 'Copernicus Climate Change Service' }],
     name: 'Weather',
     source: 'ERA5T',
     detail: 'Surface and pressure-level weather',
@@ -36,6 +40,7 @@ const layers = [
   },
   {
     id: 'A5',
+    logos: [{ file: 'easa.svg', alt: '' }, { file: 'ecac.png', alt: '' }],
     name: 'Aircraft noise',
     source: 'EASA ANP 2.3 and ECAC Doc 29',
     detail: 'Aircraft noise tables and calculation method',
@@ -44,6 +49,7 @@ const layers = [
   },
   {
     id: 'A6',
+    logos: [{ file: 'worldpop.png', alt: '' }],
     name: 'Population',
     source: 'WorldPop Saudi Arabia 2026',
     detail: 'Estimated residents in 100 m grid cells',
@@ -57,28 +63,28 @@ export function DataSources() {
     <div className="brochure spread data-sources">
       <SlideHeading>The data behind MASAR</SlideHeading>
       <Reveal delay={0.12}>
-        <table className="data-source-table" aria-label="MASAR data layers A1 to A6">
-          <colgroup><col className="data-col-layer" /><col className="data-col-source" /><col /></colgroup>
-          <thead>
-            <tr><th scope="col">Layer</th><th scope="col">Source</th><th scope="col">How MASAR uses it</th></tr>
-          </thead>
-          <tbody>
-            {layers.map(({ id, name, source, detail, use, path }) => (
-              <tr key={id}>
-                <th scope="row">
-                  <span className="data-layer">
-                    <span className="data-layer-code">{id}</span>
-                    <a className="data-layer-link" href={references.repository + '/' + path} target="_blank" rel="noreferrer">
-                      {name} <span aria-hidden="true">↗</span>
-                    </a>
-                  </span>
-                </th>
-                <td><strong>{source}</strong><span className="data-source-detail">{detail}</span></td>
-                <td>{use}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <ul className="data-source-grid" role="list" aria-label="MASAR data layers A1 to A6">
+          {layers.map(({ id, name, source, detail, use, path, logos }) => (
+            <li className="data-source-tile" key={id}>
+              <div className="data-source-logos">
+                {logos.map(({ file, alt }) => (
+                  <img key={file} src={'/images/data-sources/' + file} alt={alt} />
+                ))}
+              </div>
+              <h2 className="data-layer">
+                <span className="data-layer-code">{id}</span>
+                <a className="data-layer-link" href={references.repository + '/' + path} target="_blank" rel="noreferrer">
+                  {name} <span aria-hidden="true">↗</span>
+                </a>
+              </h2>
+              <div className="data-source-label">
+                <strong>{source}</strong>
+                <span>{detail}</span>
+              </div>
+              <p className="data-source-use">{use}</p>
+            </li>
+          ))}
+        </ul>
       </Reveal>
       <Reveal className="spread-note data-scenario-note" delay={0.23}>
         <p>Map 2’s <strong>{caseCount} what-if scenarios</strong> simulate climbs in still air. A2 tracks and A4 weather support the separate observed-flight workflow.</p>

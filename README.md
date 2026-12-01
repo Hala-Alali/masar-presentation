@@ -31,6 +31,8 @@ Slides 7, 9 and 10 play their diagrams once on entry. Add an `at` query paramete
 
 ## Research sources
 
+- Slide 4A uses the providers’ marks to identify the data sources. The logo files are bundled locally in `public/images/data-sources/`. [SANS](https://www.sans.com.sa/English) · [Wingbits](https://wingbits.com/) · [OpenAP](https://openap.dev/) · [Copernicus C3S](https://climate.copernicus.eu/branding-guidelines) · [EASA](https://www.easa.europa.eu/en) · [ECAC](https://ecac-ceac.org/about-ecac/ecac-logo) · [WorldPop](https://hub.worldpop.org/assets/logo/)
+
 - The presentation follows `Masar-SANS-Project.pptx`, including the slide 9–10 speaker notes. The supplied Airbus reference guided the palette and layout.
 - Slide 3 preserves the source deck's 310,000+ description of total flights at Jeddah in 2025. GASTAT reported 314,400 arrivals and departures. [GASTAT Air Transport Statistics 2025](https://www.stats.gov.sa/en/w/news/191)
 - The 30% by 2032 target on slide 3 is from § 4.3 of the 2025 report. [SANS Sustainability Report 2025](https://api.sans.com.sa/ccms/media/reports/esg/sans_esg_2025_en.pdf)

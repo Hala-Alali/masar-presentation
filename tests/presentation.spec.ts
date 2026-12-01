@@ -45,9 +45,11 @@ test.describe('1920 × 1080 presentation screenshots', () => {
       })
       expect(clippedBlocks).toEqual([])
       if (number === '4A') {
-        const table = page.getByRole('table', { name: 'MASAR data layers A1 to A6' })
-        await expect(table.locator('.data-layer-code')).toHaveText(['A1', 'A2', 'A3', 'A4', 'A5', 'A6'])
-        await expect(table.getByRole('link')).toHaveCount(6)
+        const sources = page.getByRole('list', { name: 'MASAR data layers A1 to A6' })
+        await expect(sources.getByRole('listitem')).toHaveCount(6)
+        await expect(sources.locator('.data-layer-code')).toHaveText(['A1', 'A2', 'A3', 'A4', 'A5', 'A6'])
+        await expect(sources.getByRole('link')).toHaveCount(6)
+        await expect(sources.locator('.data-source-logos img')).toHaveCount(7)
         await expect(page.locator('.data-scenario-note')).toContainText('48 what-if scenarios')
         await expect(page.locator('.data-scenario-note')).toContainText('A2 tracks and A4 weather')
       }
