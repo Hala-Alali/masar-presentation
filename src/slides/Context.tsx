@@ -48,7 +48,41 @@ export function DepartureProblem() {
     </div>
   )
 }
+export function SFACContext() {
+  return (
+    <div className="brochure spread">
+      <SlideHeading>MASAR and Saudi Future Airspace Concept (SFAC)</SlideHeading>
 
+      <div className="problem-content">
+        <Reveal delay={0.12}>
+          <p className="body-copy">
+            The Saudi Future Airspace Concept (SFAC) aims to modernize Saudi airspace
+            to support future air traffic demands while improving efficiency, capacity,
+            flexibility, safety, and environmental performance.
+          </p>
+        </Reveal>
+
+        <Reveal delay={0.22}>
+          <h2>Relevant SFAC Directions</h2>
+          <ul>
+            <li><strong>Airspace Efficiency:</strong> Improving the efficiency of airspace organization and operations.</li>
+            <li><strong>Environmental Performance:</strong> Supporting more environmentally efficient aviation operations.</li>
+            <li><strong>Airspace Optimization:</strong> Optimizing airspace structures to accommodate future air traffic demands.</li>
+          </ul>
+        </Reveal>
+
+        <Reveal delay={0.32}>
+          <h2>How MASAR Relates</h2>
+          <p className="body-copy">
+            MASAR compares SID departure alternatives at Jeddah Airport in terms of
+            fuel consumption, CO₂ emissions, and noise metrics. This analysis relates
+            to SFAC's broader directions toward airspace efficiency and environmental performance.
+          </p>
+        </Reveal>
+      </div>
+    </div>
+  )
+}
 const terms = [
   ['Fuel to 10,000 ft', 'Fuel burned from takeoff to 10,000 ft, the part of the example climb over the city.'],
   ['Lₐₘₐₓ', 'The highest A-weighted sound level at a ground location during one departure, in dB. The calculator reports exposure above 65 dB.'],
