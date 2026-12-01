@@ -88,13 +88,37 @@ export function Glossary() {
 }
 export function SFACContext() {
   return (
-    <Chapter
-      title="MASAR and SFAC"
-      description="MASAR's analysis of departure routes relates to SFAC's direction toward more efficient and environmentally sustainable airspace."
-      image="departure-city"
-      alt="Illustrative aircraft departure over a coastal city"
-      theme="city"
-    />
+    <div className="brochure spread">
+      <SlideHeading>MASAR and Saudi Future Airspace Concept (SFAC)</SlideHeading>
+
+      <div className="problem-content">
+        <Reveal delay={0.12}>
+          <p className="body-copy">
+            The Saudi Future Airspace Concept (SFAC) aims to modernize Saudi airspace
+            to support future air traffic demands while improving efficiency, capacity,
+            flexibility, safety, and environmental performance.
+          </p>
+        </Reveal>
+
+        <Reveal delay={0.22}>
+          <h2>Relevant SFAC Directions</h2>
+          <ul>
+            <li><strong>Airspace Efficiency:</strong> Improving the efficiency of airspace organization and operations.</li>
+            <li><strong>Environmental Performance:</strong> Supporting more environmentally efficient aviation operations.</li>
+            <li><strong>Airspace Optimization:</strong> Optimizing airspace structures to accommodate future air traffic demands.</li>
+          </ul>
+        </Reveal>
+
+        <Reveal delay={0.32}>
+          <h2>How MASAR Relates</h2>
+          <p className="body-copy">
+            MASAR compares SID departure alternatives at Jeddah Airport in terms of
+            fuel consumption, CO₂ emissions, and noise metrics. This analysis relates
+            to SFAC's broader directions toward airspace efficiency and environmental performance.
+          </p>
+        </Reveal>
+      </div>
+    </div>
   )
 }
 export function IdeaChapter() {
