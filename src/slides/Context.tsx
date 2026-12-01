@@ -86,7 +86,17 @@ export function Glossary() {
     </div>
   )
 }
-
+export function SFACContext() {
+  return (
+    <Chapter
+      title="MASAR and SFAC"
+      description="MASAR's analysis of departure routes relates to SFAC's direction toward more efficient and environmentally sustainable airspace."
+      image="departure-city"
+      alt="Illustrative aircraft departure over a coastal city"
+      theme="city"
+    />
+  )
+}
 export function IdeaChapter() {
   return (
     <Chapter
