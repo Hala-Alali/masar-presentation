@@ -87,100 +87,62 @@ export function Glossary() {
   )
 }
 export function SFACContext() {
+  const sfacDirections = [
+    {
+      icon: 'route',
+      title: 'Airspace Efficiency',
+      copy: 'Improving the efficiency of airspace organization and operations.',
+    },
+    {
+      icon: 'carbon',
+      title: 'Environmental Performance',
+      copy: 'Supporting more environmentally efficient aviation operations.',
+    },
+    {
+      icon: 'grid',
+      title: 'Airspace Optimization',
+      copy: 'Optimizing airspace structures for future traffic demands.',
+    },
+  ] as const
+
   return (
-    <div className="brochure spread">
-      <SlideHeading>MASAR × SFAC</SlideHeading>
+    <div className="brochure spread problem-spread">
+      <SlideHeading>MASAR and SFAC</SlideHeading>
 
       <div className="problem-content">
-        <Reveal delay={0.12}>
+        <Reveal className="problem-volume" delay={0.12}>
+          <h2>Saudi Future Airspace Concept</h2>
           <p className="body-copy">
-            The Saudi Future Airspace Concept (SFAC) aims to modernize Saudi
-            airspace to accommodate future air traffic demands while enhancing
-            efficiency, capacity, flexibility, safety, and environmental performance.
+            SFAC aims to modernize Saudi airspace to accommodate future air
+            traffic demands while enhancing efficiency, capacity, flexibility,
+            safety, and environmental performance.
           </p>
         </Reveal>
 
-        <Reveal delay={0.2}>
-          <h2>Key SFAC Directions</h2>
-
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
-              gap: '18px',
-              marginTop: '20px',
-            }}
-          >
-            <div
-              style={{
-                padding: '24px',
-                borderRadius: '16px',
-                background: '#eef3f8',
-                borderTop: '4px solid #24476a',
-              }}
-            >
-              <h3>Airspace Efficiency</h3>
-              <p className="body-copy">
-                Improving the efficiency of airspace organization and operations.
-              </p>
-            </div>
-
-            <div
-              style={{
-                padding: '24px',
-                borderRadius: '16px',
-                background: '#eef3f8',
-                borderTop: '4px solid #527b72',
-              }}
-            >
-              <h3>Environmental Performance</h3>
-              <p className="body-copy">
-                Supporting more environmentally efficient aviation operations.
-              </p>
-            </div>
-
-            <div
-              style={{
-                padding: '24px',
-                borderRadius: '16px',
-                background: '#eef3f8',
-                borderTop: '4px solid #8295a9',
-              }}
-            >
-              <h3>Airspace Optimization</h3>
-              <p className="body-copy">
-                Optimizing airspace structures to accommodate future traffic demands.
-              </p>
-            </div>
-          </div>
-        </Reveal>
-
-        <Reveal delay={0.32}>
-          <div
-            style={{
-              marginTop: '28px',
-              padding: '28px',
-              borderRadius: '18px',
-              background: '#142d49',
-              color: '#ffffff',
-            }}
-          >
-            <h2 style={{ color: '#ffffff' }}>How MASAR Relates</h2>
-
-            <p
-              style={{
-                color: '#e1eaf2',
-                lineHeight: 1.7,
-              }}
-            >
-              MASAR compares SID departure alternatives at Jeddah Airport in terms
-              of fuel consumption, CO₂ emissions, and noise metrics. This analysis
-              relates to SFAC's broader directions toward airspace efficiency and
-              environmental performance.
-            </p>
-          </div>
+        <Reveal className="problem-route" delay={0.23}>
+          <RouteIllustration variant="city" />
+          <p className="visual-caption">Airspace modernization</p>
         </Reveal>
       </div>
+
+      <Reveal className="impact-strip" delay={0.32}>
+        {sfacDirections.map((item) => (
+          <div key={item.title}>
+            <AviationIcon name={item.icon} />
+            <section>
+              <h2>{item.title}</h2>
+              <p>{item.copy}</p>
+            </section>
+          </div>
+        ))}
+      </Reveal>
+
+      <Reveal className="spread-note" delay={0.43}>
+        <strong>MASAR's relevance</strong> — MASAR compares SID departure
+        alternatives at Jeddah Airport through fuel consumption, CO₂ emissions,
+        and noise metrics, relating its analysis to SFAC's broader directions
+        toward airspace efficiency and environmental performance.
+      </Reveal>
     </div>
   )
 }
