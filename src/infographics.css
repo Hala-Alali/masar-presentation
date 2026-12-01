@@ -1,0 +1,853 @@
+.infographic {
+  position: absolute;
+  inset: 0;
+  color: var(--color-ink);
+  background: white;
+}
+
+.infographic-header {
+  position: absolute;
+  left: 96px;
+  top: 69px;
+}
+
+.infographic-header .slide-title {
+  font-size: 78px;
+  text-wrap: initial;
+}
+
+.infographic-header > p {
+  margin-top: 15px;
+  color: var(--color-muted);
+  font-size: 29px;
+  line-height: 1.22;
+  letter-spacing: -0.034em;
+}
+
+.infographic-footer {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  bottom: 54px;
+  padding-top: 19px;
+  border-top: 1px solid var(--line);
+  color: var(--color-muted);
+  font-size: 21px;
+  line-height: 1.4;
+  letter-spacing: -0.022em;
+}
+
+.infographic-footer strong {
+  color: var(--color-navy);
+  font-weight: 720;
+}
+
+.diagram-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.annotation-leader path,
+.annotation-bracket {
+  fill: none;
+  stroke: var(--annotation-line, #497d98);
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.annotation-leader circle {
+  fill: #eff9fc;
+  stroke: var(--annotation-line, #497d98);
+  stroke-width: 1.5;
+}
+
+.annotation-leader .annotation-dot {
+  fill: var(--annotation-line, #497d98);
+  stroke: none;
+}
+
+.workflow-redesign {
+  background: linear-gradient(180deg, #fff 16%, #f4fafc 59%, #fff 91%);
+}
+
+.workflow-contour {
+  stroke: #0e8299;
+  stroke-width: 1.85;
+}
+
+.contour-outside {
+  fill: #40b5ce26;
+}
+
+.contour-middle {
+  fill: #26a7bd28;
+}
+
+.contour-inside {
+  fill: #097b9b2e;
+}
+
+.grid-cell {
+  fill: #f1f8ff23;
+  stroke: #6b9aae;
+  stroke-opacity: 0.75;
+  stroke-width: 0.75;
+}
+
+.grid-cell--lit {
+  fill: #23c4c66b;
+  stroke: #165a73;
+  stroke-opacity: 0.8;
+}
+
+.workflow-ground-track,
+.workflow-drop-line {
+  fill: none;
+  stroke: #557d97;
+  stroke-opacity: 0.75;
+  stroke-width: 1.35;
+  stroke-dasharray: 5 5;
+}
+
+.workflow-drop-line {
+  stroke-opacity: 0.56;
+}
+
+.workflow-flight-line {
+  fill: none;
+  stroke: #087e91;
+  stroke-width: 4.5;
+  stroke-linecap: round;
+}
+
+.workflow-waypoint {
+  fill: #eefafc;
+  stroke: #087e91;
+  stroke-width: 2.1;
+}
+
+.workflow-callouts {
+  position: absolute;
+  inset: 0;
+  list-style: none;
+  pointer-events: none;
+}
+
+.workflow-callout {
+  position: absolute;
+}
+
+.workflow-callout-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 13px;
+}
+
+.workflow-callout-heading > span {
+  color: var(--color-teal);
+  font-size: 19px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+.workflow-callout h2,
+.case-redesign h2,
+.findings-redesign h2 {
+  color: var(--color-navy);
+  font-weight: 715;
+  letter-spacing: -0.052em;
+  line-height: 1.1;
+}
+
+.workflow-callout h2 {
+  font-size: 39px;
+}
+
+.workflow-callout p {
+  margin-top: 10px;
+  color: var(--color-muted);
+  font-size: 23px;
+  line-height: 1.29;
+  letter-spacing: -0.025em;
+  text-wrap: pretty;
+}
+
+.workflow-callout .stage-source {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--color-teal);
+  font-size: 18px;
+  font-weight: 680;
+  letter-spacing: 0.025em;
+}
+
+.workflow-callout p.workflow-factor {
+  display: flex;
+  align-items: baseline;
+  gap: 13px;
+  margin-top: 15px;
+}
+
+.workflow-factor strong {
+  color: var(--color-teal);
+  font-size: 66px;
+  font-weight: 725;
+  line-height: 0.97;
+  letter-spacing: -0.074em;
+}
+
+.workflow-factor span {
+  font-size: 18px;
+  font-weight: 620;
+}
+
+.workflow-caption {
+  position: absolute;
+  left: 96px;
+  bottom: 156px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-muted);
+  font-size: 19px;
+}
+
+.schematic-key {
+  width: 23px;
+  height: 8px;
+  border: 1px solid #6d9caf;
+  transform: skew(-24deg);
+  background: #ddf0f7;
+}
+
+.case-redesign {
+  background: linear-gradient(#fff 14%, #f0f8fb 75%, #fff 94%);
+}
+
+.case-exposure-field {
+  position: absolute;
+  top: 181px;
+  right: 0;
+  bottom: 169px;
+  width: 483px;
+  background: var(--color-navy);
+}
+
+.case-map-frame {
+  position: absolute;
+}
+
+.case-map-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: 1px solid #759baa;
+  outline-offset: -1px;
+  object-fit: contain;
+}
+
+.case-map-frame figcaption {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 11px);
+  color: var(--color-muted);
+  font-size: 18px;
+}
+
+.case-annotation-lines {
+  --annotation-line: #24657d;
+}
+
+.case-annotation-lines [data-leader="south-abhur"],
+.case-annotation-lines [data-leader="exposure"] {
+  --annotation-line: #147f90;
+}
+
+.case-annotation-lines [data-leader="south-abhur"] path,
+.case-annotation-lines [data-leader="exposure"] path {
+  stroke-width: 2;
+  paint-order: stroke fill;
+}
+
+.case-route-label {
+  position: absolute;
+  left: 407px;
+  top: 178px;
+}
+
+.case-route-label h2 {
+  font-size: 31px;
+}
+
+.case-route-label span {
+  display: inline-block;
+  padding-inline: 5px;
+  color: var(--color-teal);
+}
+
+.case-inventory,
+.case-climb-metrics {
+  position: absolute;
+  left: 96px;
+  width: 278px;
+}
+
+.case-inventory {
+  top: 245px;
+}
+
+.case-inventory > strong {
+  display: block;
+  color: var(--color-teal);
+  font-size: 136px;
+  line-height: 0.92;
+  font-weight: 738;
+  letter-spacing: -0.085em;
+}
+
+.case-inventory h2 {
+  margin-top: 8px;
+  font-size: 30px;
+}
+
+.case-inventory p {
+  margin-top: 11px;
+  color: var(--color-muted);
+  font-size: 22px;
+  line-height: 1.23;
+  letter-spacing: -0.026em;
+}
+
+.case-inventory .case-types {
+  margin-top: 8px;
+  font-size: 18px;
+  letter-spacing: 0;
+}
+
+.case-climb-metrics {
+  top: 528px;
+}
+
+.case-climb-metrics h2 {
+  font-size: 22px;
+  letter-spacing: -0.023em;
+}
+
+.case-climb-metrics dl {
+  display: grid;
+  gap: 21px;
+  margin-top: 19px;
+}
+
+.case-climb-metrics dl > div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 3px;
+}
+
+.case-climb-metrics dt {
+  color: var(--color-muted);
+  font-size: 21px;
+}
+
+.case-climb-metrics dd {
+  color: var(--color-navy);
+  font-size: 68px;
+  font-weight: 725;
+  line-height: 0.97;
+  letter-spacing: -0.067em;
+}
+
+.case-climb-metrics small,
+.case-ground-number small,
+.aircraft-value small,
+.cap-values small {
+  font-size: 0.43em;
+  letter-spacing: -0.03em;
+}
+
+.case-ground-metric,
+.case-population-metric {
+  position: absolute;
+  left: 1570px;
+  right: 82px;
+  color: #fff;
+}
+
+.case-ground-metric {
+  top: 304px;
+}
+
+.case-population-metric {
+  top: 641px;
+}
+
+.case-ground-metric h2 {
+  color: white;
+  font-size: 33px;
+}
+
+.case-ground-metric bdi {
+  display: block;
+  width: fit-content;
+  margin-top: 3px;
+  color: var(--on-dark);
+  font-size: 21px;
+}
+
+.case-ground-number {
+  margin-top: 17px;
+  color: var(--color-bright-teal);
+  font-weight: 735;
+  font-size: 73px;
+  line-height: 0.99;
+  letter-spacing: -0.068em;
+  font-variant-numeric: tabular-nums;
+}
+
+.case-population-metric .case-ground-number {
+  margin-top: 0;
+  color: white;
+  font-size: 65px;
+}
+
+.case-ground-label {
+  max-width: 240px;
+  margin-top: 10px;
+  color: var(--on-dark);
+  font-size: 22px;
+  line-height: 1.27;
+  letter-spacing: -0.02em;
+  text-wrap: pretty;
+}
+
+.case-demo-link {
+  position: absolute;
+  left: 1570px;
+  top: 829px;
+}
+
+.case-demo-link .slide-link {
+  color: var(--color-bright-teal);
+  font-size: 24px;
+}
+
+.case-evidence-footer {
+  bottom: 50px;
+}
+
+.case-evidence-footer p + p {
+  margin-top: 3px;
+}
+
+.findings-redesign {
+  background: linear-gradient(180deg, white 0 18%, #f6fafc 18% 78%, white 92%);
+}
+
+.aircraft-comparison {
+  position: absolute;
+  left: 96px;
+  top: 207px;
+  width: 1001px;
+}
+
+.aircraft-comparison-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 120px;
+}
+
+.aircraft-comparison-intro h2 {
+  font-size: 43px;
+}
+
+.aircraft-comparison-intro p {
+  margin-top: 10px;
+  font-size: 24px;
+  color: var(--color-muted);
+  letter-spacing: -0.023em;
+}
+
+.aircraft-ratio {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-left: 1px solid var(--line);
+  padding: 9px 1px 9px 22px;
+  color: var(--color-teal);
+}
+
+.aircraft-ratio strong {
+  color: var(--color-teal);
+  font-size: 70px;
+  line-height: 0.87;
+  font-weight: 735;
+  letter-spacing: -0.063em;
+  white-space: nowrap;
+}
+
+.aircraft-ratio span {
+  color: var(--color-muted);
+  font-size: 18px;
+  line-height: 1.12;
+  font-weight: 660;
+  white-space: nowrap;
+}
+
+.aircraft-table {
+  width: 100%;
+  margin-top: 23px;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.aircraft-profile-column {
+  width: 49%;
+}
+
+.aircraft-table thead th {
+  padding: 0 17px 12px;
+  color: var(--color-muted);
+  font-size: 21px;
+  font-weight: 660;
+  line-height: 1.2;
+  vertical-align: bottom;
+  letter-spacing: -0.024em;
+}
+
+.aircraft-table thead th:first-child {
+  padding-left: 0;
+}
+
+.aircraft-table thead .aircraft-threshold {
+  display: block;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.aircraft-row {
+  height: 208px;
+  border-block: 1px solid var(--line);
+}
+
+.aircraft-row th {
+  position: relative;
+  padding: 0;
+}
+
+.aircraft-designation {
+  position: absolute;
+  top: 17px;
+  left: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.aircraft-designation strong {
+  color: var(--color-navy);
+  font-size: 32px;
+  font-weight: 740;
+  letter-spacing: -0.05em;
+}
+
+.aircraft-designation span {
+  color: var(--color-muted);
+  font-size: 17px;
+  font-weight: 530;
+}
+
+.aircraft-profile {
+  position: absolute;
+  left: 0;
+  bottom: 6px;
+  width: 466px;
+  height: auto;
+  overflow: visible;
+}
+
+.profile-guide {
+  fill: none;
+  stroke: #aac5d5;
+  stroke-width: 1;
+  stroke-dasharray: 5 8;
+}
+
+.profile-tail {
+  fill: #204563;
+  stroke: #183b59;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+
+.profile-body,
+.profile-detail {
+  fill: #f7fcff;
+  stroke: #204c6d;
+  stroke-width: 1.65;
+  stroke-linejoin: round;
+}
+
+.profile-detail {
+  fill: #cddfe9;
+}
+
+.profile-door {
+  fill: #f6fbff;
+  stroke: #7b99ae;
+  stroke-width: 0.9;
+}
+
+.profile-engine {
+  fill: #e7f2f8;
+}
+
+.profile-panel-line {
+  fill: none;
+  stroke: #7799ae;
+  stroke-width: 1;
+}
+
+.profile-length {
+  fill: #355a72;
+  font-size: 20px;
+  font-weight: 620;
+}
+
+.profile-dimension {
+  fill: none;
+  stroke: #7298ac;
+  stroke-width: 1.2;
+}
+
+.aircraft-row--widebody .profile-tail {
+  fill: #0f8794;
+  stroke: #066776;
+}
+
+.aircraft-row td {
+  padding: 7px 17px 0;
+}
+
+.aircraft-value p {
+  color: var(--color-navy);
+  font-size: 53px;
+  line-height: 1.05;
+  font-weight: 745;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.071em;
+  white-space: nowrap;
+}
+
+.aircraft-value-track {
+  height: 5px;
+  margin-top: 15px;
+  background: #dceaf1;
+}
+
+.aircraft-value-track span {
+  display: block;
+  height: 100%;
+  background: #2e6383;
+  transform-origin: left center;
+}
+
+.aircraft-row--widebody .aircraft-value-track span {
+  background: #11949d;
+}
+
+.aircraft-evidence {
+  margin-top: 28px;
+  color: var(--color-muted);
+  font-size: 20px;
+  line-height: 1.34;
+  letter-spacing: -0.02em;
+}
+
+.profile-source {
+  margin-top: 10px;
+  color: var(--color-muted);
+  font-size: 17px;
+}
+
+.technical-findings {
+  position: absolute;
+  left: 1142px;
+  top: 166px;
+  right: 0;
+  bottom: 136px;
+  padding: 51px 97px 35px 47px;
+  background: var(--color-navy);
+  color: var(--on-dark);
+}
+
+.technical-findings h2 {
+  color: white;
+  font-size: 40px;
+}
+
+.technical-findings p {
+  margin-top: 14px;
+  font-size: 22px;
+  line-height: 1.31;
+  letter-spacing: -0.018em;
+  text-wrap: pretty;
+}
+
+.route-figure {
+  margin-top: 11px;
+}
+
+.route-figure svg,
+.cap-comparison svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.route-figure .diagram,
+.cap-comparison .diagram {
+  fill: #bfdaea;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.route-figure .prominent {
+  fill: var(--color-bright-teal);
+  font-size: 22px;
+  font-weight: 745;
+}
+
+.departure-runway,
+.route-dimension-line,
+.shared-route-guide {
+  stroke: #8eafc8;
+  stroke-width: 1.25;
+}
+
+.shared-route-guide {
+  stroke-dasharray: 5 5;
+}
+
+.shared-route-drawn {
+  stroke: var(--color-bright-teal);
+  stroke-width: 3.3;
+  stroke-linecap: round;
+}
+
+.route-fork {
+  fill: var(--color-navy);
+  stroke: var(--color-bright-teal);
+  stroke-width: 2.3;
+}
+
+.route-branch-line {
+  stroke: #94bad2;
+  stroke-width: 1.4;
+}
+
+.route-branch-pin {
+  fill: #b8d5e7;
+}
+
+.technical-findings .technical-caption {
+  margin-top: -5px;
+  font-size: 16px;
+}
+
+.altitude-restriction {
+  margin-top: 25px;
+  padding-top: 22px;
+  border-top: 1px solid #6f96b273;
+}
+
+.altitude-restriction h2 {
+  font-size: 36px;
+}
+
+.altitude-restriction > p {
+  margin-top: 11px;
+}
+
+.cap-comparison {
+  display: grid;
+  grid-template-columns: 244px 1fr;
+  gap: 23px;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.cap-comparison figcaption {
+  margin-top: 4px;
+  color: #b9d5e7;
+  font-size: 15px;
+}
+
+.cap-axis,
+.cap-baseline,
+.cap-limited {
+  stroke: #7f9db5;
+  stroke-width: 1.4;
+}
+
+.cap-axis--guide {
+  stroke-dasharray: 3 4;
+}
+
+.cap-baseline {
+  stroke: #aac8db;
+  stroke-dasharray: 5 4;
+  stroke-width: 2.1;
+}
+
+.cap-limited {
+  stroke: var(--color-bright-teal);
+  stroke-width: 2.8;
+}
+
+.cap-values {
+  display: grid;
+  grid-template-columns: max-content 23px max-content;
+  gap: 10px;
+  align-items: end;
+}
+
+.cap-values dt {
+  color: var(--on-dark);
+  font-size: 17px;
+}
+
+.cap-values dd {
+  margin-top: 3px;
+  color: white;
+  font-size: 43px;
+  font-weight: 720;
+  line-height: 1;
+  letter-spacing: -0.068em;
+  white-space: nowrap;
+}
+
+.cap-values > div:last-child dd {
+  color: var(--color-bright-teal);
+}
+
+.cap-values > span {
+  padding-bottom: 3px;
+  color: #9bb9ce;
+  font-size: 25px;
+  line-height: 1;
+}
+
+.technical-findings .cap-atc {
+  margin-top: 12px;
+  font-size: 20px;
+}
